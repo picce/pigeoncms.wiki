@@ -1,6 +1,6 @@
 ! Pigeon Cms by Pigeon Labs
 Cms made with c# (using NET framework 3.5, SqlServer2005 or Express edition) with many Joomla-like features.
-Check [[documentation](<documentation>)] and getting started guide for more informations.
+Check [documentation](<documentation>) and getting started guide for more informations.
 
 
 *Main features*
