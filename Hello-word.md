@@ -1,8 +1,10 @@
-! Create your first module
-Create a new folder in modules folder. The folder naming must follows this rules: {{namespace.modulename}}. Example {{PigeonCms.HelloWorld}}
+##Create your first module
 
-Create module descriptor {{install.xml}}
-{{
+Example `PigeonCms.HelloWorld`
+
+Create module descriptor `install.xml`
+
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <install 
     installerVersion="1.0.0"
@@ -30,20 +32,21 @@ Create module descriptor {{install.xml}}
 		<param name="Age" type="text" default="0" label="Your age" description="" />
     </params>
 </install>
-}}
+```
 
-Create {{views}} folder. This folder contains the user control(s) that manage module rendering. It is allowed to put different views (user controls).
-Create a new user control. Ex: {{default.ascx}}
-{{
+Create `views `folder. This folder contains the user control(s) that manage module rendering. It is allowed to put different views (user controls).
+Create a new user control. Ex: `default.ascx`
+```xml
 <%@ Control EnableViewState="false" Language="C#" AutoEventWireup="true" CodeFile="Default.ascx.cs" Inherits="Controls_HelloWord" %>
 <div class='moduleBody modHelloWord <%=BaseModule.CssClass %>'>
     <%=LitOutput %>
 </div>
-}}
+```
+
 This is easiest module structure. It only contins the output of a variable (LitOutput).
 
-And now the code behind {{default.ascx.cs}}
-{{
+And now the code behind `default.ascx.cs`
+```csharp
 using System;
 using System.Data;
 using System.Configuration;
@@ -109,4 +112,4 @@ public partial class Controls_HelloWord: PigeonCms.BaseModuleControl
         }
     }
 }
-}}
+```
