@@ -4,7 +4,6 @@
   *  [Install website](<Install website>)
 * Project and development
   *  [Project structure](<Project structure>)
-  *  [Build](<Build>)
   *  [Hello word](<Hello word>) module
 * Main topics
   *  [Themes](<Themes>)
