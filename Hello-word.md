@@ -6,6 +6,7 @@ Exampl: `PigeonCms.HelloWorld`
 Create module descriptor `install.xml`
 
 `
+>
 <?xml version="1.0" encoding="utf-8" ?>
 <install 
     installerVersion="1.0.0"
@@ -32,5 +33,5 @@ Create module descriptor `install.xml`
 		</param>
 		<param name="Age" type="text" default="0" label="Your age" description="" />
     </params>
-</install>
+</install> 
 `
